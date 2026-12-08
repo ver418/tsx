@@ -1,0 +1,165 @@
+/* Homepage only. The shared Pass Two styles continue to serve the other pages. */
+.home .hero {
+  isolation: isolate;
+  background: radial-gradient(ellipse at 77% 30%, #372041 0, #1b1529 47%, #100d19 90%);
+  border: 0;
+}
+.hero-horizon {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 86%;
+  z-index: -2;
+}
+.home .hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, #1410200a 52%, #13101b23 78%, #130f1c 100%),
+    linear-gradient(90deg, #1710203b 0, #16102028 37%, transparent 65%);
+}
+.home .hero .container { min-height: min(53rem,100svh - 4.75rem); padding-block: clamp(3.5rem,8vw,7.5rem) clamp(7rem,13vw,11rem); }
+.home .hero-grid { gap: clamp(2rem,6vw,6.4rem); }
+.home .hero h1 { font-size: clamp(3.2rem,8vw,7.2rem); }
+.home .hero-slogan { font-size: clamp(1.56rem,2.65vw,2.55rem); margin-bottom: 1.35rem; }
+.home .hero-lead { max-width: 48ch; font-size: 1.06rem; line-height: 1.66; color: #f1e8f2; }
+.home .hero-art { max-width: 31.5rem; }
+.home .hero-art::before, .home .hero-art::after { display: none; }
+.home .rendered-coin img { mask-image: radial-gradient(ellipse closest-side at 50% 49%, #000 89%, transparent 100%); }
+.home .hero-art figcaption { color: #e8dbe7; margin-top: -.4rem; }
+.principles-section {
+  padding-block: clamp(4.4rem,9vw,8rem);
+  border-block: 1px solid #4c374a;
+  background: radial-gradient(ellipse at 13% 39%, #24312f82, transparent 45%), linear-gradient(135deg,#191325,#1b1329 63%,#14101c);
+}
+.principles-section .mission-layout { grid-template-columns: minmax(14rem,.83fr) minmax(0,1fr); gap: clamp(3rem,9vw,9rem); }
+.principles-section .mission-lede { align-self: start; position: sticky; top: 2rem; }
+.principles-section h2 { max-width: 12ch; font-size: clamp(2.9rem,5.2vw,5.25rem); }
+.principles-section .mission-intro { font-size: 1.09rem; }
+.principles-section .principles::before {
+  left: 1.52rem;
+  bottom: 3.5rem;
+  background: linear-gradient(#f3cb80,#aa7762 65%,#e5b975);
+}
+.principles-section .principles li {
+  grid-template-columns: 3.05rem minmax(0,1fr);
+  gap: .36rem 1.35rem;
+  padding-bottom: 1.8rem;
+}
+.principles-section .principle-initial { width: 3.05rem; height: 3.05rem; font-size: 1.55rem; }
+.principles-section .principles h3 { font-size: clamp(1.58rem,2.75vw,2.3rem); margin-top: .17rem; }
+.principles-section .principles p { font-size: clamp(1.04rem,1.36vw,1.16rem); line-height: 1.62; }
+.mission-feature {
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 115%, #87604465, transparent 61%),
+    radial-gradient(ellipse at 77% 4%, #4225506b, transparent 59%),
+    #181223;
+  border-bottom: 1px solid #503947;
+  padding-block: clamp(4.6rem,11vw,10rem);
+}
+.mission-feature .mission-close { max-width: none; border: 0; padding: 0; }
+.mission-feature .mission-close::before {
+  content: '';
+  display: block;
+  width: 3.7rem;
+  height: 1px;
+  background: var(--gold);
+  margin: 0 auto 1.8rem;
+}
+.mission-feature h2 { color: var(--gold); font-size: clamp(2.05rem,4.25vw,4rem); margin: 0 auto 1.3rem; }
+.mission-feature .mission-close p {
+  color: var(--paper);
+  font: clamp(1.6rem,3.8vw,3.15rem)/1.28 var(--display);
+  margin-inline: auto;
+  max-width: 29ch;
+  text-wrap: balance;
+}
+.mission-context { margin: 2rem auto 0; max-width: 36rem; }
+.mission-context h2 { color: var(--emerald); font: 650 1.06rem/1.35 var(--reading); margin-bottom: .75rem; }
+.mission-context p { color: var(--muted); margin-inline: auto; }
+.ecosystem-section {
+  background: radial-gradient(ellipse at 2% 17%, #292140, transparent 43%), var(--night);
+  padding-block: clamp(4.3rem,9vw,8rem) 3rem;
+}
+.ecosystem-section > .container > h2 { font-size: clamp(2.8rem,5vw,5.15rem); margin-bottom: clamp(1.8rem,4.5vw,3.5rem); }
+.ecosystem-paths { display: grid; grid-template-columns: 1.22fr .9fr; gap: 1rem; }
+.path {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-content: end;
+  padding: clamp(1.2rem,2.9vw,2.5rem);
+  gap: .3rem 1.3rem;
+  color: var(--paper);
+  text-decoration: none;
+}
+.path-primary, .path-treasury { min-height: 14rem; border: 1px solid #785b70; overflow: hidden; isolation: isolate; }
+.path-primary { background: linear-gradient(148deg,#3c234b,#201426); border-radius: .3rem 4rem .3rem .3rem; }
+.path-treasury { background: linear-gradient(147deg,#23413b,#192429); border-radius: 3rem .3rem .3rem .3rem; }
+.path-primary::before, .path-treasury::before {
+  content: '';
+  position: absolute;
+  top: -55%;
+  right: -13%;
+  width: 75%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #dbc18446;
+  box-shadow: 0 0 0 1.4rem #dbc18411;
+  z-index: -1;
+}
+.path:hover .path-name, .path:focus-visible .path-name { color: var(--gold); }
+.path-name { font: clamp(1.8rem,3.3vw,3.1rem)/1.13 var(--display); }
+.path-summary { color: var(--muted); grid-column: 1; grid-row: 2; }
+.path-arrow { color: var(--gold); grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 1.55rem; }
+.path-directory { grid-column: 1 / -1; padding: 0 .1rem; }
+.path-directory .path {
+  grid-template-columns: minmax(10rem,1fr) minmax(0,1fr) auto;
+  align-items: center;
+  padding: 1.15rem .75rem 1.15rem .15rem;
+  min-height: 4.6rem;
+  border-bottom: 1px solid var(--faint-line);
+}
+.path-directory .path-name { font-size: clamp(1.45rem,2.8vw,2.25rem); }
+.path-directory .path-summary { grid-column: 2; grid-row: 1; }
+.path-directory .path-arrow { grid-column: 3; grid-row: 1; }
+.framework-details { margin-block: 2.8rem 1rem; border-block: 1px solid var(--line); }
+.framework-details summary { min-height: 44px; padding: 1rem .35rem; font-weight: 650; color: var(--gold); cursor: pointer; }
+.framework-details .container { width: 100%; }
+.ecosystem-section .section { padding-block: 1.2rem; }
+.ecosystem-section .section h2 { font-size: clamp(1.55rem,3.25vw,2.35rem); }
+.ecosystem-section .section:last-child .panel { border-bottom: 0; padding-bottom: 0; }
+@media (max-width: 850px) {
+  .principles-section .mission-layout { gap: 3rem; }
+}
+@media (max-width: 670px) {
+  .home .hero .container { min-height: auto; padding-block: 2.6rem 8rem; }
+  .home .hero-horizon { height: 58%; object-position: 8% 93%; }
+  .home .hero::after { background: linear-gradient(180deg,#171020 28%,transparent 70%,#17102033 87%,#130f1c 100%); }
+  .home .hero h1 { font-size: clamp(3.3rem,13vw,5.25rem); }
+  .home .hero-slogan { margin-bottom: .75rem; }
+  .home .hero-art { width: min(90%,25rem); margin-block: .2rem 1.55rem; }
+  .home .hero .hero-actions { align-items: flex-start; }
+  .principles-section .mission-layout { grid-template-columns: minmax(0,1fr); gap: 1.35rem; }
+  .principles-section .mission-lede { position: static; }
+  .principles-section h2 { max-width: 14ch; }
+  .principles-section .principles li { gap: .25rem .85rem; padding-bottom: 1.3rem; }
+  .ecosystem-paths { grid-template-columns: minmax(0,1fr); }
+  .path-primary, .path-treasury { min-height: 8.3rem; }
+  .path-directory .path { grid-template-columns: minmax(0,1fr) auto; }
+  .path-directory .path-summary { grid-column: 1; grid-row: 2; }
+  .path-directory .path-arrow { grid-column: 2; grid-row: 1 / span 2; }
+}
+
+@media (max-width: 670px) {
+  .home .hero-grid { row-gap: 0; }
+  .home .hero-horizon { mask-image: linear-gradient(180deg, transparent 0, #000 27%); }
+}
